@@ -1,6 +1,6 @@
 {
   "dataset": "ai-obligations-atlas",
-  "generatedAt": "2026-11-15T06:40:33.937Z",
+  "generatedAt": "2026-12-07T19:56:49.064Z",
   "interfaceVersion": "1.0.0",
   "metamodelVersion": "2.7.0",
   "metamodelCommit": "2121f8c840758182c8b8bdc486cf07b304feaa2f",
@@ -5355,7 +5355,7 @@
       "verification": {
         "lastVerified": "2026-10-27",
         "freshnessThreshold": "P30D",
-        "stale": false,
+        "stale": true,
         "confidence": {
           "score": 0.848,
           "band": "high",
@@ -6884,7 +6884,7 @@
       "verification": {
         "lastVerified": "2026-10-27",
         "freshnessThreshold": "P30D",
-        "stale": false,
+        "stale": true,
         "confidence": {
           "score": 0.898,
           "band": "high",
@@ -7650,7 +7650,7 @@
       "verification": {
         "lastVerified": "2026-10-27",
         "freshnessThreshold": "P30D",
-        "stale": false,
+        "stale": true,
         "confidence": {
           "score": 0.948,
           "band": "high",
@@ -8348,7 +8348,7 @@
       "verification": {
         "lastVerified": "2026-10-27",
         "freshnessThreshold": "P30D",
-        "stale": false,
+        "stale": true,
         "confidence": {
           "score": 0.898,
           "band": "high",
@@ -8460,7 +8460,7 @@
       "verification": {
         "lastVerified": "2026-10-27",
         "freshnessThreshold": "P30D",
-        "stale": false,
+        "stale": true,
         "confidence": {
           "score": 0.898,
           "band": "high",
@@ -8572,7 +8572,7 @@
       "verification": {
         "lastVerified": "2026-10-27",
         "freshnessThreshold": "P30D",
-        "stale": false,
+        "stale": true,
         "confidence": {
           "score": 0.898,
           "band": "high",
@@ -8678,7 +8678,7 @@
       "verification": {
         "lastVerified": "2026-10-27",
         "freshnessThreshold": "P30D",
-        "stale": false,
+        "stale": true,
         "confidence": {
           "score": 0.898,
           "band": "high",
@@ -8786,7 +8786,7 @@
       "verification": {
         "lastVerified": "2026-10-27",
         "freshnessThreshold": "P30D",
-        "stale": false,
+        "stale": true,
         "confidence": {
           "score": 0.898,
           "band": "high",
@@ -8891,7 +8891,7 @@
       "verification": {
         "lastVerified": "2026-10-27",
         "freshnessThreshold": "P30D",
-        "stale": false,
+        "stale": true,
         "confidence": {
           "score": 0.898,
           "band": "high",
@@ -8998,7 +8998,7 @@
       "verification": {
         "lastVerified": "2026-10-27",
         "freshnessThreshold": "P30D",
-        "stale": false,
+        "stale": true,
         "confidence": {
           "score": 0.898,
           "band": "high",
@@ -9109,7 +9109,7 @@
       "verification": {
         "lastVerified": "2026-10-27",
         "freshnessThreshold": "P30D",
-        "stale": false,
+        "stale": true,
         "confidence": {
           "score": 0.898,
           "band": "high",
@@ -9221,7 +9221,7 @@
       "verification": {
         "lastVerified": "2026-10-27",
         "freshnessThreshold": "P30D",
-        "stale": false,
+        "stale": true,
         "confidence": {
           "score": 0.898,
           "band": "high",
@@ -9480,7 +9480,7 @@
       "verification": {
         "lastVerified": "2026-10-27",
         "freshnessThreshold": "P30D",
-        "stale": false,
+        "stale": true,
         "confidence": {
           "score": 0.848,
           "band": "high",
